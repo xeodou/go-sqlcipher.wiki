@@ -1,0 +1,1 @@
+* [Buidling in windows](https://github.com/xeodou/go-sqlcipher/wiki/Building#building-in-windows)
